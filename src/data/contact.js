@@ -19,12 +19,6 @@ export const TEAM = [
         email: "onouh7@gmail.com",
         phones: ["+201200063055", "+15035065006"],
     },
-    {
-        name: "Mohamed Atef",
-        role: "Point of contact",
-        email: "mohamedatef5115@gmail.com",
-        phones: ["+201123360043"],
-    },
 ];
 
 /* Default person behind "contact us" CTAs, the Home channels and the form fallback. */

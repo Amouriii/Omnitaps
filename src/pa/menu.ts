@@ -110,7 +110,7 @@ export const LOCATION = {
  * Until it is set, the floating button explains itself instead of opening a
  * chat with a wrong number — the site never fakes a working channel.
  */
-export const WHATSAPP_NUMBER = "201123360043"; // owner's WhatsApp — guests' orders/reservations land here
+export const WHATSAPP_NUMBER = "201200063055"; // owner's WhatsApp — guests' orders/reservations land here
 
 export const egp = (n: number) =>
   `${n.toLocaleString("en-EG", { maximumFractionDigits: 2 })} EGP`;
